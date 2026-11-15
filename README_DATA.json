@@ -56,19 +56,19 @@
         "name": "HDCharts",
         "repo_url": "https://github.com/HDCharts/charts",
         "logo_url": "https://github.com/HDCharts.png",
-        "total_merged": 614,
+        "total_merged": 632,
         "categories": {
-          "fix": 126,
-          "feat": 99,
+          "fix": 127,
+          "feat": 100,
           "refactor": 41,
           "perf": 2,
-          "docs": 111,
+          "docs": 115,
           "test": 8,
           "chore": 89,
           "build": 2,
-          "ci": 63,
+          "ci": 71,
           "revert": 1,
-          "other": 72
+          "other": 76
         }
       }
     ]
