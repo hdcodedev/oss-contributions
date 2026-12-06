@@ -715,23 +715,6 @@
                 }
               ],
               "contribution_text": "#5167: fix(extension): allow killing detached processes | #5162: fix: preserve images when editing messages with checkpoint | #5150: fix(core): implement deduplication of tool_use blocks to prevent API errors and add tests"
-            },
-            {
-              "kind": "pr",
-              "status": "MERGED",
-              "repo_name": "metabrainz/listenbrainz-android",
-              "repo_url": "https://github.com/metabrainz/listenbrainz-android",
-              "logo_url": "https://github.com/metabrainz.png",
-              "tech_stack": "Kotlin",
-              "contributions": [
-                {
-                  "number": 673,
-                  "title": "feat: Migrate to DataStore and add shared module",
-                  "url": "https://github.com/metabrainz/listenbrainz-android/pull/673",
-                  "text": "#673: feat: Migrate to DataStore and add shared module"
-                }
-              ],
-              "contribution_text": "#673: feat: Migrate to DataStore and add shared module"
             }
           ]
         }
