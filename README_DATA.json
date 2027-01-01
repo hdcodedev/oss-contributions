@@ -56,13 +56,13 @@
         "name": "HDCharts",
         "repo_url": "https://github.com/HDCharts/charts",
         "logo_url": "https://github.com/HDCharts.png",
-        "total_merged": 641,
+        "total_merged": 642,
         "categories": {
           "fix": 128,
           "feat": 102,
           "refactor": 41,
           "perf": 2,
-          "docs": 118,
+          "docs": 119,
           "test": 8,
           "chore": 89,
           "build": 2,
@@ -200,40 +200,6 @@
                 }
               ],
               "contribution_text": "#3426: Apply the global APK filter when the app filter is blank"
-            },
-            {
-              "kind": "pr",
-              "status": "OPEN",
-              "repo_name": "Kilo-Org/kilocode",
-              "repo_url": "https://github.com/Kilo-Org/kilocode",
-              "logo_url": "https://github.com/Kilo-Org.png",
-              "tech_stack": "Kotlin",
-              "contributions": [
-                {
-                  "number": 15132,
-                  "title": "fix(jetbrains): keep unsent chat drafts during session navigation",
-                  "url": "https://github.com/Kilo-Org/kilocode/pull/15132",
-                  "text": "#15132: fix(jetbrains): keep unsent chat drafts during session navigation"
-                }
-              ],
-              "contribution_text": "#15132: fix(jetbrains): keep unsent chat drafts during session navigation"
-            },
-            {
-              "kind": "pr",
-              "status": "OPEN",
-              "repo_name": "Kilo-Org/kilocode",
-              "repo_url": "https://github.com/Kilo-Org/kilocode",
-              "logo_url": "https://github.com/Kilo-Org.png",
-              "tech_stack": "TypeScript",
-              "contributions": [
-                {
-                  "number": 15127,
-                  "title": "fix(vscode): allow copying full provider errors while retrying",
-                  "url": "https://github.com/Kilo-Org/kilocode/pull/15127",
-                  "text": "#15127: fix(vscode): allow copying full provider errors while retrying"
-                }
-              ],
-              "contribution_text": "#15127: fix(vscode): allow copying full provider errors while retrying"
             },
             {
               "kind": "pr",
